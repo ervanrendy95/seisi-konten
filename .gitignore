@@ -1,0 +1,12 @@
+# Berkas kerja tidak boleh ikut ke repo publik
+*.blend
+*.blend1
+*.psd
+*.ai
+*.zip
+.DS_Store
+Thumbs.db
+# Jangan pernah ada kredensial di sini
+.env
+*.token
+*secret*
